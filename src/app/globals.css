@@ -1,0 +1,7 @@
+/* src/app/globals.css */
+/* This file imports Tailwind's base styles. */
+/* Do not add other styles here. */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
